@@ -4,9 +4,6 @@
 
 ## Module
 - Common
-    - Event
-    - Module
-    - View
 - Content
 - Form
 - Group
@@ -15,4 +12,6 @@
 - Response
 - Setting
 - Tools
+    - JSON Format
+    - Text Compare
 - User
