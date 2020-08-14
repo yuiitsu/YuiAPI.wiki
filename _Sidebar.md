@@ -17,4 +17,4 @@
 - User
 
 ## Data
-- Data Structure
+- [Data Structure](https://github.com/yuiitsu/YuiAPI/wiki/Data-Structure)
