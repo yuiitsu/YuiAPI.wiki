@@ -15,3 +15,6 @@
     - JSON Format
     - Text Compare
 - User
+
+## Data
+- Data Structure
